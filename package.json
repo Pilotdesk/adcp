@@ -44,7 +44,7 @@
     "cookie-parser": "^1.4.7",
     "dotenv": "^17.2.3",
     "express": "^4.22.1",
-    "express-rate-limit": "^8.2.1",
+    "express-rate-limit": "^8.5.1",
     "free-email-domains": "^1.2.21",
     "jsonwebtoken": "^9.0.3",
     "marked": "^17.0.1",
